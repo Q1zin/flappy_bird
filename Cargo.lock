@@ -2215,6 +2215,7 @@ name = "flappy_bird"
 version = "0.1.0"
 dependencies = [
  "bevy",
+ "rand",
 ]
 
 [[package]]
